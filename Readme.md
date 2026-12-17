@@ -18,8 +18,6 @@ Configuración del entorno de desarrollo con bind mount en `docker-compose.yml`,
 ![](capturas/2.png)
 *Ficha de información del módulo mostrando autor, categoría (`Servicios`), nombre técnico (`parguela_reparaciones`), licencia (`LGPL versión 3`) y versión (`19.0.1.0.0`).*
 
-> **Pendiente de añadir (Hito 1):** captura de `cat /etc/odoo/odoo.conf` dentro del contenedor y captura de `ls -l` comprobando la titularidad de los ficheros a nombre del usuario del sistema.
-
 ---
 
 ## 2. Hito 2. Modelo
@@ -31,8 +29,6 @@ Definición del modelo `parguela.reparacion` en `models/models.py` con sus campo
 
 ![](capturas/9.png)
 *Listado de modelos en Odoo (modo desarrollador) donde figura `parguela.reparacion` con la descripción `Reparación de un equipo`.*
-
-> **Pendiente de añadir (Hito 2):** captura desplegando `Columns` de `parguela_reparacion` en pgAdmin y captura del detalle/ficha del modelo `parguela.reparacion` donde se visualicen sus campos.
 
 ---
 
@@ -48,8 +44,6 @@ Creación en `views/views.xml` de la vista de lista (`<list>`), la vista de form
 
 ![](capturas/7.png)
 *Aviso de validación de Odoo (`Faltan campos obligatorios`) al intentar guardar un registro dejando vacío el campo `Cliente`.*
-
-> **Pendiente de añadir (Hito 3):** captura del menú **Taller** desplegado en el selector/menú de aplicaciones.
 
 ---
 
@@ -71,8 +65,6 @@ Incorporación de la vista de búsqueda (`<search>`) con campos de búsqueda, fi
 
 ![](capturas/14.png)
 *Lista de Reparaciones tras reinstalar el módulo (`Activar`) y dar de alta nuevamente el registro `REP-001`.*
-
-> **Pendiente de añadir (Hito 4):** captura mostrando únicamente el filtro `Pendientes` aplicado sobre el listado.
 
 ---
 
